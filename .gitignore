@@ -1,0 +1,74 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# ===== Virtual Environment =====
+venv/
+env/
+.venv/
+ENV/
+.ENV/
+
+# ===== MySQL dumps =====
+*.sql
+*.sql.gz
+
+# ===== VSCode =====
+.vscode/
+.history/
+*.code-workspace
+
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+._*
+
+# ===== Byte-compiled / cache =====
+*.cache/
+*.pytest_cache/
+
+# ===== Packaging =====
+build/
+dist/
+pip-wheel-metadata/
+
+# ===== Environment Variables / Secrets =====
+.env
+.env.*
+*.pem
+*.key
+
+# ===== Test Data =====
+*.sqlite3
+*.db
+
+# ===== Logs =====
+logs/
+*.log
+log/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Tooling =====
+.idea/
+.pytest_cache/
+.mypy_cache/
+coverage/
+
+# ===== Temporary =====
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
