@@ -83,6 +83,8 @@ bank_project/
 │     ├── repositories_account.py
 │     ├── repositories_card.py
 │     ├── repositories_credit.py
+│     ├── repositories_transaction.py
+│     ├── repositories_user.py
 │     └── repositories_admin.py
 │
 └── services/
@@ -90,7 +92,9 @@ bank_project/
       ├── account_service.py
       ├── transaction_service.py
       ├── card_service.py
+      ├── profile_service.py
       └── admin_service.py
+      
 ```
 
 ---
